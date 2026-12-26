@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "powered=true,test=0": {
+      "model": "orelalerts:block/receiver_on"
+    },
+    "powered=false,test=0": {
+      "model": "orelalerts:block/receiver"
+    },
+    "powered=true,test=1": {
+      "model": "orelalerts:block/receiver_on"
+    },
+    "powered=false,test=1": {
+      "model": "orelalerts:block/receiver_on"
+    },
+    "powered=true,test=2": {
+      "model": "orelalerts:block/receiver_on"
+    },
+    "powered=false,test=2": {
+      "model": "orelalerts:block/receiver_on"
+    },
+    "powered=true,test=3": {
+      "model": "orelalerts:block/receiver_on"
+    },
+    "powered=false,test=3": {
+      "model": "orelalerts:block/receiver_on"
+    },
+    "powered=true,test=4": {
+      "model": "orelalerts:block/receiver_on"
+    },
+    "powered=false,test=4": {
+      "model": "orelalerts:block/receiver_on"
+    },
+    "powered=true,test=5": {
+      "model": "orelalerts:block/receiver_on"
+    },
+    "powered=false,test=5": {
+      "model": "orelalerts:block/receiver_on"
+    }
+  }
+}
