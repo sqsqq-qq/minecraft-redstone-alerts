@@ -1,4 +1,4 @@
-![Orel Alerts](docs/cover.svg)
+![Minecraft · Redstone Alerts](docs/cover.svg)
 
 **Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · v1.2.1**
 
